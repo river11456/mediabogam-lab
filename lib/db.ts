@@ -8,7 +8,7 @@ import { BASE } from './store';
    나중에 서버 방식으로 되돌릴 때는 이 파일만 바꾸면 돼요 (getDb().prepare(...).run/get/all 모양 유지). */
 
 /** 시연 데이터를 새로 배포하면 이 값을 바꿔요. 바꾸면 모든 사람의 화면이 새 시연 데이터로 다시 시작해요. */
-const SEED_VERSION = '2026-11-30-2';
+const SEED_VERSION = '2026-11-30-3';
 const KEY = 'mb_lab_db_' + SEED_VERSION;
 
 type Val = string | number | null | undefined | boolean;

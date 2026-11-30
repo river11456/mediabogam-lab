@@ -6,8 +6,8 @@ export const STAGES: Stage[] = ['plan', 'shoot', 'edit', 'review', 'done'];
 export const WORK_STAGES = ['plan', 'shoot', 'edit', 'review'] as const;
 export type WorkStage = (typeof WORK_STAGES)[number];
 
-export const TEAM = ['민서연', '강도현', '윤지호'];
-export const DEFAULT_USER = '윤지호';
+export const TEAM = ['문혜령', '강재현', '유광진'];
+export const DEFAULT_USER = '유광진';
 export const FORMATS = ['숏폼', '롱폼'];
 
 /** "…으로 넘기기" 조사 */
